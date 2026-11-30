@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Srini Anandagopal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a senior delivery leader's portfolio, calm and exact
+   IDEA a delivery route map: every initiative travels Request, Discovery, Build SOW, Handover, Release
+   PICTURE the route line drawn large, with live initiatives sitting at their stations
+   COLOUR white, ink #121212, red #e3120b for the route, slate #2e6f8e, panels #e3ecf0; night #10191e
+   TYPE Source Serif 4 600 display + Inter text
+   LAYOUT laptop: title band, full-width route beneath; phone: title, route turned vertical, sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4a5258,#a9b5bc);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#182630);--rule:light-dark(#cfd8dd,#2a3a45)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--slate)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,64px)}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:20px}
+h3{font-size:22px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:68ch}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule)}
+nav .tab{background:var(--red);color:#fff;font-weight:600;padding:4px 10px;text-decoration:none;margin-right:auto}
+nav a:not(.tab){color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}
+nav a:not(.tab):hover{color:var(--red)}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-bottom:28px}
+.role{font-size:19px;color:var(--mute);margin-top:14px}
+.lede{font-size:17px;margin:0}
+.route{background:var(--panel);padding:clamp(22px,3vw,40px) max(5vw,16px) clamp(26px,3vw,44px)}
+.route h2{font-size:22px;margin-bottom:6px}
+.route .sub{color:var(--mute);margin-bottom:26px}
+.line{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.line::before{content:"";position:absolute;left:10px;right:10px;top:13px;height:8px;background:var(--red);border-radius:4px}
+.stn{position:relative;padding-right:14px}
+.dot{width:34px;height:34px;border-radius:50%;background:var(--bg);border:7px solid var(--red);position:relative;z-index:1}
+.stn h3{font-family:Inter,sans-serif;font-size:17px;letter-spacing:0;margin:14px 0 4px}
+.stn .what{font-size:14px;color:var(--mute);margin-bottom:12px}
+.chip{display:block;background:var(--bg);border-left:4px solid var(--slate);padding:7px 10px;font-size:14px;line-height:1.35;margin-bottom:6px}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.case{border-top:2px solid var(--ink);padding:18px 0 26px}
+.case .tag{color:var(--red);font-weight:600;font-size:14px;margin-bottom:6px}
+.case dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 14px;margin:12px 0 0;font-size:15px}
+.case dt{font-weight:600}
+.case dd{margin:0}
+.ways{background:var(--panel)}
+.waygrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
+.way{border-top:1px solid var(--rule);padding-top:14px}
+.way p{font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{border-bottom:1px solid var(--rule);padding:10px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+ul.plain li span:last-child{color:var(--mute);font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tools span{border:1px solid var(--rule);padding:6px 12px;font-size:14px}
+.eras{position:relative;height:64px;margin:22px 0 8px;background:var(--panel)}
+.era{position:absolute;top:0;bottom:0;display:flex;align-items:center;padding:0 10px;color:#fff;font-size:14px;font-weight:600;line-height:1.2;overflow:hidden}
+.ticks{position:relative;height:20px;font-size:13px;color:var(--mute);margin-bottom:26px;font-variant-numeric:tabular-nums}
+.jobs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.job{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:0 16px;border-top:1px solid var(--rule);padding:12px 0}
+.job .yr{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.job .t{font-weight:600;line-height:1.35}
+.job .o{color:var(--mute);font-size:14px}
+.job .d{font-size:14px;margin-top:4px}
+.aiband{background:var(--ink);color:var(--bg)}
+.aiband h2{color:var(--bg)}
+.aiband .sub{color:color-mix(in srgb,var(--bg) 75%,transparent);margin-bottom:24px}
+.journey{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.stage{display:flex;flex-direction:column;gap:6px}
+.stage .nm{background:color-mix(in srgb,var(--bg) 14%,transparent);padding:8px 10px;font-weight:600;font-size:14px}
+.cap{background:var(--red);color:#fff;padding:8px 10px;font-size:14px;line-height:1.3;font-weight:600}
+.cap small{display:block;font-weight:400;opacity:.9;font-size:13px}
+.cap.cont{opacity:.55}
+.core{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;padding:12px;border:1px solid color-mix(in srgb,var(--bg) 35%,transparent);font-size:14px}
+.core span{background:color-mix(in srgb,var(--bg) 14%,transparent);padding:5px 10px}
+footer{background:var(--ink);color:var(--bg)}
+footer a{color:var(--bg);font-weight:600}
+footer h2{color:var(--bg)}
+.contact{display:flex;flex-wrap:wrap;gap:14px 40px;font-size:17px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+footer .note{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+@media (prefers-reduced-motion:no-preference){.dot{animation:pop .5s ease-out backwards}.stn:nth-child(2) .dot{animation-delay:.1s}.stn:nth-child(3) .dot{animation-delay:.2s}.stn:nth-child(4) .dot{animation-delay:.3s}.stn:nth-child(5) .dot{animation-delay:.4s}}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.waygrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+.line{grid-template-columns:minmax(0,1fr)}
+.line::before{left:13px;right:auto;top:10px;bottom:10px;width:8px;height:auto}
+.stn{display:grid;grid-template-columns:34px minmax(0,1fr);gap:0 16px;padding:0 0 18px}
+.stn h3{margin-top:5px}
+.stn .body{grid-column:2}
+.cases,.two,.waygrid,.jobs,.journey{grid-template-columns:minmax(0,1fr)}
+.cap.cont{display:none}
+.era{font-size:12px;padding:0 6px}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+  <a class="tab" href="#top">Srini Anandagopal</a>
+  <a href="#ai">AI work</a>
+  <a href="#work">Selected work</a>
+  <a href="#approach">How I work</a>
+  <a href="#career">Career</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header class="band wrap hero" id="top">
+  <div>
+    <h1>Srini Anandagopal</h1>
+    <div class="role">Principal Solution Delivery Manager, NSW Department of Planning, Housing and Infrastructure</div>
+  </div>
+  <p class="lede">I take digital initiatives from a first request to a funded, staffed and scheduled delivery. I have more than 20 years in enterprise systems and digital delivery, and since 2018 I have worked on the NSW Planning Portal as an analyst, lead BA, project manager and now delivery lead. I am now bringing AI into that work, with designs that keep planners in charge of every decision.</p>
+</header>
+
+<section class="route" aria-labelledby="route-h">
+  <div class="wrap">
+    <h2 id="route-h">One route, many initiatives</h2>
+    <p class="sub">I run a portfolio of initiatives at the same time, each at a different stage. This is the route they all travel, with examples of the work at each stage.</p>
+    <ol class="line" id="line"></ol>
+  </div>
+</section>
+
+<section class="band aiband" id="ai" aria-labelledby="ai-h">
+  <div class="wrap">
+    <h2 id="ai-h">AI across the development application journey</h2>
+    <p class="sub">My concept for a statewide planning platform: five AI capabilities built once on a shared core, so every council benefits, large or small. AI recommends, planners decide.</p>
+    <div class="journey" id="journey"></div>
+    <div class="core"><strong>Shared core</strong><span>Site intelligence</span><span>Rules library</span><span>Document reading</span><span>Case history</span><span>Trust and audit</span></div>
+  </div>
+</section>
+
+<section class="band wrap" id="work">
+  <h2>Selected work</h2>
+  <div class="cases" id="cases"></div>
+</section>
+
+<section class="band ways" id="approach">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <div class="waygrid" id="ways"></div>
+  </div>
+</section>
+
+<section class="band wrap" id="career">
+  <h2>Career</h2>
+  <p>Three chapters: Oracle and HR systems implementation, then insurance and CRM programs, then NSW Government digital transformation centred on the NSW Planning Portal.</p>
+  <div class="eras" id="eras"></div>
+  <ol class="jobs" id="jobs"></ol>
+</section>
+
+<section class="band wrap" id="background">
+  <div class="two">
+    <div>
+      <h2>Platforms and skills</h2>
+      <div class="tools" id="tools"></div>
+      <h3 style="margin-top:28px">Education</h3>
+      <p>Bachelor of Technology, Information Technology, Sri Venkateswara College of Engineering (Anna University), 2003</p>
+    </div>
+    <div>
+      <h2>Certifications</h2>
+      <ul class="plain" id="certs"></ul>
+    </div>
+  </div>
+</section>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="contact">
+      <span>Email: <a href="mailto:srini.anand@gmail.com">srini.anand@gmail.com</a></span>
+      <span>LinkedIn: <a href="https://www.linkedin.com/in/srini-anandagopal-5112aa2/">linkedin.com/in/srini-anandagopal-5112aa2</a></span>
+      <span>Based in Sydney, NSW</span>
+    </div>
+    <p class="note">Work examples describe my role and approach. Figures, vendor names and internal details are left out deliberately.</p>
+  </div>
+</footer>
+
+<script>
+{
+const stations=[
+  {n:"Request",w:"A business area submits an idea. I walk them through how delivery works and what a realistic timeline looks like.",c:["Delivery approach and timeline pack for every new requestor","AI use case proposals"]},
+  {n:"Discovery",w:"Size the discovery, agree the approach, kick off with every stakeholder, and put the right lead BA in the room.",c:["Planning reform initiatives","Compliance enhancements","Onboarding new partners to a platform"]},
+  {n:"Build SOW",w:"Turn the requirements into a scoped, costed statement of work and the vendor contract that matches it.",c:["Multi-release build SOWs","Matching vendor contracts"]},
+  {n:"Handover",w:"A formal handover to the project manager and delivery team, with a clear escalation path for scope, changes and money.",c:["Two projects sharing one delivery team"]},
+  {n:"Release",w:"Land the change in a planned portal release, with accessibility testing and warranty built in from the start.",c:["Releases planned around blackout periods"]}
+];
+document.getElementById('line').innerHTML=stations.map(s=>`<li class="stn"><div class="dot" aria-hidden="true"></div><div class="body"><h3>${s.n}</h3><div class="what">${s.w}</div>${s.c.map(x=>`<span class="chip">${x}</span>`).join('')}</div></li>`).join('');
+
+const journey=[
+  ["Discover",[["Pathway Navigator","What applies to my site?"]]],
+  ["Understand",[["Pathway Navigator","Exempt, complying or DA",1]]],
+  ["Prepare",[["Document Builder","Site-specific templates"]]],
+  ["Submit",[["Health Check","Check, fix, repeat"]]],
+  ["Triage",[["Smart Triage","Ready, RFI or review"]]],
+  ["Assess",[["Assessment Copilot","Cited checks for planners"]]],
+  ["Determine",[["Assessment Copilot","Planner signs off",1]]]
+];
+document.getElementById('journey').innerHTML=journey.map(j=>`<div class="stage"><div class="nm">${j[0]}</div>${j[1].map(c=>`<div class="cap${c[2]?' cont':''}">${c[0]}<small>${c[1]}</small></div>`).join('')}</div>`).join('');
+
+const cases=[
+  {t:"AI",h:"An AI-assisted Planning Portal, from pre-DA guidance to assessment",ctx:"Applicants struggle to work out which rules apply to their site and what to lodge, and councils spend time on incomplete applications and repeated requests for information.",role:"Solution design lead",did:"Shaped five AI use cases for the development application journey: a pathway and requirements finder, a self-assessment health check, risk-based triage, assurance support for assessors and site-specific document templates. Wrote an AI governance approach aligned to the NSW AI Ethics Policy, then evolved the design into one shared core: site intelligence, a versioned rules library, document reading, case history and an audit layer, with cited answers and human sign-off.",out:"A staged prototype, pilot and scale plan, designed so small councils with no AI budget benefit as much as large ones. The principle throughout: AI recommends, planners decide."},
+  {t:"Delivery",h:"Running a portfolio from discovery to handover",ctx:"Several business areas want changes to large government digital platforms at once, each with its own urgency, budget and sensitivity.",role:"Principal Solution Delivery Manager",did:"Size each discovery, write the discovery and build SOWs, cost solution options side by side, run stakeholder kick-offs, set up the vendor contract, and hand each project to its project manager with a clear escalation path. Set vendor expectations on monthly resourcing reports, transparent subcontracting, leave notice and warranty in every contract, and built accessibility testing into every estimate.",out:"Business owners agree realistic timelines up front, SOWs are signed on schedule and projects start with a named owner and team."},
+  {t:"Transformation",h:"Digitising planning applications across NSW",ctx:"Planning applications under the Environmental Planning and Assessment Act were paper based, slow and hard to track for applicants, councils and agencies.",role:"BA Practice Manager and Lead Business Analyst",did:"Ran discovery, cost-benefit analysis and business cases for the Portal's application products, led and mentored a team of more than 15 in-house and vendor BAs, and set common BA standards. Proposed a preliminary completeness check so incomplete applications return to the applicant instead of sitting with council.",out:"The Portal was adopted by every NSW council and the state agencies under the Premier's 2021 mandate. The completeness check became a standard step in every planning application workflow."},
+  {t:"Regulation",h:"Turning new building laws into portal functions",ctx:"The Design and Building Practitioners Act and the Residential Apartment Buildings Act needed compliance tracking and enforcement to work digitally.",role:"Principal Business Analyst, NSW Department of Customer Service",did:"Worked with policy, legal and industry stakeholders and the Office of the Building Commissioner, ran the regulatory impact and gap analysis, and recommended building the functions into the existing Portal rather than buying a separate system.",out:"Compliance and enforcement delivered inside the NSW Planning Portal, avoiding a separate system."},
+  {t:"Integration",h:"Reviving a stalled heritage integration",ctx:"An integration between the NSW Planning Portal and Heritage NSW's Heritage Management System had stopped in UAT, leaving staff re-keying data and re-uploading documents.",role:"Principal Business Systems Analyst and Delivery Manager",did:"Restarted the project with a team of three: re-ran workshops, redefined the API specifications and data mapping, designed the Azure-hosted, OAuth-secured two-way integration, and recommended a phased MVP release plan.",out:"Two-way data and document transfer delivered by the end of 2024, removing most of the manual double handling."},
+  {t:"Data",h:"Rescuing a workers compensation data migration",ctx:"A migration of policy and claims data from five organisations into Guidewire was rated red.",role:"Data Cleansing Lead, iCare",did:"Led a team of data analysts, set the data quality and transformation rules, and ran the cleansing, dry runs and validation.",out:"More than 100,000 records migrated on time with very high accuracy."}
+];
+document.getElementById('cases').innerHTML=cases.map(c=>`<article class="case"><div class="tag">${c.t}</div><h3>${c.h}</h3><p>${c.ctx}</p><dl><dt>My role</dt><dd>${c.role}</dd><dt>What I did</dt><dd>${c.did}</dd><dt>Result</dt><dd>${c.out}</dd></dl></article>`).join('');
+
+const ways=[
+  ["Realistic before optimistic","I would rather agree an honest timeline with a business owner at the start than explain a missed date at the end."],
+  ["People over logos","How each person performs and takes responsibility matters more to me than a vendor's reputation."],
+  ["Transparency both ways","I share scope, cost and risk openly, and I ask vendors and teams to do the same."],
+  ["Clear handovers","Every project leaves my hands with a named owner, a team and a written escalation path."],
+  ["AI recommends, people decide","Every AI design I put forward cites its sources, shows its confidence and logs a human sign-off."],
+  ["Analyst at heart","I still read the requirements myself, because a scope is only as good as the understanding behind it."]
+];
+document.getElementById('ways').innerHTML=ways.map(w=>`<div class="way"><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
+
+document.getElementById('tools').innerHTML=["Pega","Drupal","Jira","Confluence","Microsoft Azure","Microsoft Copilot","Azure AI Foundry","AI use case design","AI governance (NSW AIAF)","REST APIs and OAuth","ServiceNow","Power BI","SAP Finance integration","Oracle HCM and Payroll","Guidewire PolicyCentre","Siebel CRM","Data warehousing","Agile delivery","Business cases","Statements of work","Vendor management","Executive reporting"].map(t=>`<span>${t}</span>`).join('');
+
+const eras=[
+  {n:"Oracle and HR systems",a:2003,b:2014.9,c:"var(--slate)"},
+  {n:"Insurance and CRM",a:2014.9,b:2017.9,c:"var(--mute)"},
+  {n:"NSW Government digital",a:2018,b:2027,c:"var(--red)"}
+];
+const A=2003,B=2027,pc=y=>((y-A)/(B-A)*100).toFixed(2);
+document.getElementById('eras').outerHTML=`<div class="eras" role="img" aria-label="Career from 2003 to today in three chapters">${eras.map(e=>`<div class="era" style="left:${pc(e.a)}%;width:${pc(e.b)-pc(e.a)}%;background:${e.c}" title="${e.n}"></div>`).join('')}</div><div class="ticks">${[[2003,"2003"],[2010,"2010"],[2018,"2018"]].map(t=>`<span style="position:absolute;left:${pc(t[0])}%">${t[1]}</span>`).join("")}<span style="position:absolute;right:0">Today</span></div><div class="tools" style="margin:-14px 0 26px">${eras.map(e=>`<span style="border-left:10px solid ${e.c}">${e.n}</span>`).join('')}</div>`;
+
+document.getElementById('jobs').innerHTML=[
+  ["2026 to now","Principal Solution Delivery Manager","NSW Department of Planning, Housing and Infrastructure","Leads initiatives from request through discovery, SOW and handover to release."],
+  ["2025 to 2026","Digital Consultant","NSW Department of Planning, Housing and Infrastructure","Delivery management with business and systems analysis."],
+  ["2024 to 2025","Principal Business Systems Analyst and Senior Delivery Manager","Department of Climate Change, Energy, the Environment and Water","Revived the Heritage NSW integration with the NSW Planning Portal; release planning and executive reporting."],
+  ["2021 to 2024","Lead Business Analyst and Project Manager","NSW Department of Planning and Environment","BA Practice Manager on the ePlanning program (Pega and Drupal): business cases, vendor selection and a team of more than 15 BAs."],
+  ["2020 to 2022","Principal Business Analyst and Delivery Manager","NSW Department of Customer Service","Digital compliance and enforcement for new building laws in the NSW Planning Portal."],
+  ["2018 to 2020","Senior and Principal Business Analyst roles","NSW Department of Planning and Environment","SAP Finance integration, data lake and warehouse strategy, and grants and rebates roadmaps."],
+  ["2018","Integration Business Analyst","NSW Rural Fire Service","First API integration between the NSW Planning Portal and an external agency."],
+  ["2015 to 2017","Business Data Analyst and Data Cleansing Lead","iCare","Led data analysts on a Guidewire implementation and data migration."],
+  ["2014 to 2015","Project Manager and Senior Integration Business Analyst","NRMA","Siebel CRM to ERP integration, with cost and benefit reporting to the steering committee."],
+  ["2013 to 2015","HCM Technology Lead and Solutions Consultant","The Star and Lendlease","Led Oracle HCM and Payroll implementations and integrations."],
+  ["2009 to 2012","Oracle HCM Consultant","NSW Health, Central NSW Councils, Australian Bureau of Statistics","Oracle HR, Payroll and Time and Labour implementations."],
+  ["2003 to 2008","Senior Analyst and HCM Technology Analyst","Oracle (India) and Al Hokair Group (Saudi Arabia)","Where it started: Oracle applications analysis and HR technology."]
+].map(j=>`<li class="job"><span class="yr">${j[0]}</span><div><div class="t">${j[1]}</div><div class="o">${j[2]}</div><div class="d">${j[3]}</div></div></li>`).join('');
+
+document.getElementById('certs').innerHTML=[
+  ["Oracle Global Human Resources Cloud 2017 Certified Implementation Specialist","2018"],
+  ["Oracle E-Business Suite R12 HCM Certified Implementation Specialist","2013"],
+  ["ITIL Certified Professional","Earned"],
+  ["AI for Everyone (DeepLearning.AI)","Completed"],
+  ["CBAP certification training","Completed"],
+  ["Microsoft Certified: AI Transformation Leader","Next"],
+  ["PRINCE2 Agile Foundation and Practitioner","Working towards"],
+  ["Salesforce Certified Platform Foundations","Working towards"],
+  ["Salesforce Certified Platform Administrator","Working towards"],
+  ["Salesforce Certified Business Analyst","Target early 2027"]
+].map(c=>`<li><span>${c[0]}</span><span>${c[1]}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
